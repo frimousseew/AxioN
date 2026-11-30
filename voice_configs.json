@@ -1,0 +1,46 @@
+{
+    "1575883542880067816": {
+        "vc": 1575884940816683159,
+        "cat": 1575884937092006108,
+        "buttons": [
+            "tv_lock",
+            "tv_unlock",
+            "tv_hide",
+            "tv_reveal",
+            "tv_rename",
+            "tv_limit",
+            "tv_mute",
+            "tv_unmute",
+            "tv_deafen",
+            "tv_undeafen",
+            "tv_permit",
+            "tv_ban",
+            "tv_transfer",
+            "tv_claim"
+        ],
+        "interface_channel": 1575884943035207720,
+        "interface_message": 1575884948697776290
+    },
+    "1528694954292019220": {
+        "vc": 1575921423208288346,
+        "cat": 1575921421111136480,
+        "buttons": [
+            "tv_lock",
+            "tv_unlock",
+            "tv_hide",
+            "tv_reveal",
+            "tv_rename",
+            "tv_limit",
+            "tv_mute",
+            "tv_unmute",
+            "tv_deafen",
+            "tv_undeafen",
+            "tv_permit",
+            "tv_ban",
+            "tv_transfer",
+            "tv_claim"
+        ],
+        "interface_channel": 1575921425246584883,
+        "interface_message": 1575921429537497332
+    }
+}

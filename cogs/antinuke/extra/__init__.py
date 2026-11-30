@@ -1,0 +1,1 @@
+"""Optional antinuke event cogs."""
